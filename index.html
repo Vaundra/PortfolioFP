@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vasundra | Frontend Developer</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#0F172A,#1E3A8A,#2563EB);
+    color:white;
+}
+
+nav{
+    width:100%;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    padding:20px 8%;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#d0d8ea;
+    font-size:18px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#2563EB;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.card{
+
+    width:850px;
+    max-width:95%;
+    text-align:center;
+    background:rgba(255,255,255,0.10);
+    border:1px solid rgba(255,255,255,0.20);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:60px 40px;
+    box-shadow:0px 0px 30px rgba(0,0,0,0.30);
+
+}
+
+.card h3{
+    font-size:24px;
+    color:#38BDF8;
+    margin-bottom:15px;
+}
+
+.card h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.card h2{
+    font-size:32px;
+    color:#E2E8F0;
+    margin-bottom:25px;
+}
+
+.card p{
+    font-size:18px;
+    line-height:1.8;
+    color:#CBD5E1;
+    margin-bottom:35px;
+}
+.resume{
+    display:inline-block;
+    text-decoration:none;
+    background:transparent;
+    color:white;
+    padding:15px 35px;
+    border:2px solid #38BDF8;
+    border-radius:10px;
+    font-size:17px;
+    margin:10px;
+    transition:0.3s;
+}
+
+.resume:hover{
+    background:#38BDF8;
+    color:#0F172A;
+    transform:translateY(-5px);
+}
+.contact{
+    display:inline-block;
+    text-decoration:none;
+    background:transparent;
+    color:white;
+    padding:15px 35px;
+    border:2px solid #38BDF8;
+    border-radius:10px;
+    font-size:17px;
+    margin:10px;
+    transition:0.3s;
+}
+
+.contact:hover{
+    background:#38BDF8;
+    color:#0F172A;
+    transform:translateY(-5px);
+}
+
+@media(max-width:768px){
+
+nav{
+
+flex-direction:column;
+gap:20px;
+
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+
+}
+.card h1{
+
+font-size:40px;
+
+}
+
+.card h2{
+
+font-size:24px;
+
+}
+.card p{
+
+font-size:16px;
+
+}
+}
+
+@media(max-width:480px){
+
+nav ul{
+
+flex-direction:column;
+
+}
+.card{
+
+padding:40px 20px;
+
+}
+.card h1{
+
+font-size:30px;
+
+}
+.card h2{
+
+font-size:20px;
+
+}
+.card h3{
+
+font-size:18px;
+
+}
+.card p{
+
+font-size:15px;
+
+}
+.resume,
+.contact{
+width:100%;
+
+}
+}
+
+</style>
+</head>
+<body>
+<nav>
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="About.html">About</a></li>
+<li><a href="Skills.html">Skills</a></li>
+<li><a href="Project.html">Projects</a></li>
+<li><a href="Contact.html">Contact</a></li>
+
+</ul>
+</nav>
+
+<section class="hero">
+<div class="card">
+<h3>👋 Hello, I'm</h3>
+<h1>Vasundra R</h1>
+<h2>Aspiring Frontend Developer</h2>
+<p>I'm an Electronics and Communication Engineering student passionate about building responsive and user-friendly websites. I have learned HTML, CSS, JavaScript, Bootstrap, and React, and I'm continuously improving my frontend development skills by creating real-world projects.</p>
+<a href="Vasundra_R_Resume.jpg" target="_blank" class="resume">📄 View Resume</a>
+<a href="Contact.html" target="_blank" class="contact">📧 Contact Me</a>
+
+
+</div>
+</section>
+</body>
+</html>
